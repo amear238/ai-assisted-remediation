@@ -150,4 +150,4 @@ If reliability, control, and portability matter to you more than a demo, this is
 
 ---
 
-<sub>This repository documents a private production system. The live workflow and infrastructure are not published — it runs on owned hardware with real credentials. The architecture, safety model, and evidence reproduced here are faithful to the running system. Interactive deck: `SLIDESHOW_BUILD/CASE_STUDY_01_Self_Healing_AI_Infrastructure_INTERACTIVE.html`.</sub>
+<sub>This repository documents a private production system. The live workflow and infrastructure are not published — it runs on owned hardware with real credentials. The architecture, safety model, and evidence reproduced here are faithful to the running system. Interactive deck: [view the slides](https://amear238.github.io/self-healing-ai-infrastructure/SLIDESHOW_BUILD/CASE_STUDY_01_Self_Healing_AI_Infrastructure_INTERACTIVE.html).</sub>
