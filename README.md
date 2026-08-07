@@ -15,7 +15,7 @@
 
 | 90 days | 3 destructive tests | 60 seconds |
 |:---:|:---:|:---:|
-| Zero manual intervention for routine operations | All three detected and diagnosed — recovered in scope, or escalated to a human | Maximum detection window for any failure |
+| Zero manual intervention for routine operations | All three detected and reported — recovered in scope, or escalated to a human | Maximum detection window for any failure |
 
 ---
 
