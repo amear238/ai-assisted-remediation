@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>AI-Assisted Remediation — Case Study 01</title>
+<meta name="description" content="A monitoring agent on self-hosted n8n and Gemini that diagnosed failures and proposed fixes, with human approval over Telegram before any fix ran."/>
+<style>
+  :root { --yellow:#FFCC00; --bg:#050505; --surface:#0A0A0A; --border:#333; --text:#EAEAEA; --muted:#888; --teal:#2dd4bf; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--text); font:16px/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; padding:48px 20px; }
+  main { max-width:720px; margin:0 auto; }
+  .label { color:var(--muted); font-size:12px; letter-spacing:.12em; text-transform:uppercase; margin-bottom:12px; }
+  h1 { font:700 40px/1.15 Georgia, serif; margin-bottom:20px; }
+  p { margin-bottom:16px; }
+  .byline { color:var(--muted); font-size:14px; }
+  ul { list-style:none; margin:32px 0; border-top:1px solid var(--border); }
+  li { border-bottom:1px solid var(--border); }
+  a { color:var(--teal); }
+  li a { display:block; padding:16px 4px; text-decoration:none; }
+  li a:hover, li a:focus { background:var(--surface); color:var(--yellow); }
+  li span { display:block; color:var(--muted); font-size:13px; }
+  footer { color:var(--muted); font-size:14px; margin-top:32px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="label">Case Study 01</div>
+  <h1>AI-Assisted Remediation</h1>
+  <p>A monitoring agent I built and ran on my own server from April to July 2026. On a schedule it checked a web service running in Docker. When the check failed, it diagnosed the cause with stated reasoning, proposed the exact fix, and waited for my approval over Telegram before running it.</p>
+  <p class="byline">Built by Amear B. Ahmad under his freelance practice, Harbour Frameworks.</p>
+  <ul>
+    <li><a href="https://github.com/amear238/self-healing-ai-infrastructure#readme">Read the case study<span>The README: the loop, the approval gate, three failure tests, limitations</span></a></li>
+    <li><a href="SLIDESHOW_BUILD/CASE_STUDY_01_Self_Healing_AI_Infrastructure_INTERACTIVE.html">View the slides<span>Nine slides, use the arrow keys</span></a></li>
+    <li><a href="https://github.com/amear238/self-healing-ai-infrastructure/blob/main/CASE_STUDY_01_WRITTEN.md">Longer written version<span>The same build in prose</span></a></li>
+  </ul>
+  <footer>Amear B. Ahmad · <a href="mailto:bani.amear@gmail.com">bani.amear@gmail.com</a> · <a href="https://github.com/amear238">github.com/amear238</a></footer>
+</main>
+</body>
+</html>
