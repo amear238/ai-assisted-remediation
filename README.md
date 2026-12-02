@@ -153,4 +153,4 @@ Amear B. Ahmad · bani.amear@gmail.com
 
 ---
 
-<sub>This repository documents a private system. The workflow isn't published: it ran on my own hardware with real credentials. The schedule, what it checked, and the approval instruction described here match the saved workflow. Interactive deck: [view the slides](https://amear238.github.io/self-healing-ai-infrastructure/SLIDESHOW_BUILD/CASE_STUDY_01_Self_Healing_AI_Infrastructure_INTERACTIVE.html). Longer written version: [CASE_STUDY_01_WRITTEN.md](CASE_STUDY_01_WRITTEN.md).</sub>
+<sub>This repository documents a private system. The workflow isn't published: it ran on my own hardware with real credentials. The schedule, what it checked, and the approval instruction described here match the saved workflow. Interactive deck: [view the slides](https://amear238.github.io/ai-assisted-remediation/SLIDESHOW_BUILD/CASE_STUDY_01_Self_Healing_AI_Infrastructure_INTERACTIVE.html). Longer written version: [CASE_STUDY_01_WRITTEN.md](CASE_STUDY_01_WRITTEN.md).</sub>
