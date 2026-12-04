@@ -411,7 +411,7 @@
         <div class="slide-label">SYS.INIT // 01</div>
         <div style="margin-bottom:8px;" class="hero-serif">A case study</div>
         <div class="hero-display">AI-Assisted<br>Remediation</div>
-        <div class="hero-sub">Ran April–July 2026 &nbsp;·&nbsp; Approval before any fix &nbsp;·&nbsp; Three deliberate failure tests</div>
+        <div class="hero-sub">Ran April–July 2026 &nbsp;·&nbsp; Designed around approval &nbsp;·&nbsp; Three deliberate failure tests</div>
         <div class="slide-body" style="margin-top:28px;">
           Focused on failure recovery, approval boundaries, infrastructure ownership, and operational reliability.
         </div>
@@ -439,7 +439,7 @@
           An AI monitoring agent on my own server. On a schedule, it checked a web service running in Docker.
         </div>
         <div class="slide-body" style="margin-top:20px;">
-          When it found a problem, <span style="color:var(--yellow);">Google Gemini</span> worked out what was wrong and proposed a fix. Then it sent the fix to me on <span style="color:var(--yellow);">Telegram</span> and waited for my approval before changing anything.
+          When it found a problem, <span style="color:var(--yellow);">Google Gemini</span> worked out what was wrong and proposed a fix. Then it sent the fix to me on <span style="color:var(--yellow);">Telegram</span> and was designed to wait for my approval before changing anything.
         </div>
         <div class="callout" style="margin-top:28px;">
           Ran April to July 2026. Switched off since.
@@ -662,9 +662,9 @@
       <!-- ── SLIDE 05 ─────────────────────────── -->
       <div class="slide">
         <div class="slide-label">SAFETY_BOUNDARY // 05</div>
-        <div class="slide-h1">Approval Before Any Fix</div>
+        <div class="slide-h1">Designed to Wait for Approval</div>
         <div class="slide-body" style="margin-top:16px;max-width:760px;">
-          The agent's instructions forbade running any fix or modifying command until a human approved it. It sent the issue, the proposed commands and its <span style="color:var(--yellow);">reasoning</span> to Telegram, then waited.
+          In the saved version, the agent's instructions forbid any fix until a human approves it. It sends the proposed commands and <span style="color:var(--yellow);">reasoning</span> to Telegram, then waits. During testing I also ran the agent with a fail-safe to act on its own.
         </div>
         <div class="artifact-box" style="margin-top:20px;">
           <div class="artifact-header">
