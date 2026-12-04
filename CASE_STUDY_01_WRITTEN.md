@@ -14,9 +14,9 @@ A self-hosted n8n instance running in Docker, with Google Gemini as the reasonin
 
 It ran on my own server for about 90 days. Not an enterprise customer deployment. It's a proof-of-competence build.
 
-## The safety model: approval before any fix
+## The safety model: designed to wait for approval
 
-The agent's instructions forbade running any fix or modifying command until I approved it. When it found a problem, it sent a plain-language summary over Telegram, covering what the issue was and how it came about, with the specific fix and its reasoning, and waited for my approval.
+In the saved version, the agent's instructions forbid running any fix or modifying command until I approve it. When it finds a problem, it sends a plain-language summary over Telegram, covering what the issue is and how it came about, with the specific fix and its reasoning, and waits for my approval. During testing I also ran the agent with a fail-safe to act on its own.
 
 ## The memorable failure
 

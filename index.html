@@ -4,7 +4,7 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>AI-Assisted Remediation — Case Study 01</title>
-<meta name="description" content="A monitoring agent on self-hosted n8n and Gemini that diagnosed failures and proposed fixes, with human approval over Telegram before any fix ran."/>
+<meta name="description" content="A monitoring agent on self-hosted n8n and Gemini that diagnosed failures and proposed fixes, with fixes designed to wait for human approval over Telegram."/>
 <style>
   :root { --yellow:#FFCC00; --bg:#050505; --surface:#0A0A0A; --border:#333; --text:#EAEAEA; --muted:#888; --teal:#2dd4bf; }
   * { box-sizing:border-box; margin:0; padding:0; }
@@ -27,7 +27,7 @@
 <main>
   <div class="label">Case Study 01</div>
   <h1>AI-Assisted Remediation</h1>
-  <p>A monitoring agent I built and ran on my own server from April to July 2026. On a schedule it checked a web service running in Docker. When the check failed, it diagnosed the cause with stated reasoning, proposed the exact fix, and waited for my approval over Telegram before running it.</p>
+  <p>A monitoring agent I built and ran on my own server from April to July 2026. On a schedule it checked a web service running in Docker. When the check failed, it diagnosed the cause with stated reasoning, and proposed the exact fix. Every fix was designed to wait for my approval over Telegram. During testing I also ran the agent with a fail-safe to act on its own.</p>
   <p class="byline">Built by Amear B. Ahmad under his freelance practice, Harbour Frameworks.</p>
   <ul>
     <li><a href="https://github.com/amear238/ai-assisted-remediation#readme">Read the case study<span>The README: the loop, the approval gate, three failure tests, limitations</span></a></li>

@@ -1,6 +1,6 @@
 # AI-Assisted Remediation
 
-AI-assisted diagnosis of a web service on my own server (April to July 2026), with fixes that ran only after my approval.
+AI-assisted diagnosis of a web service on my own server (April to July 2026), with fixes designed to wait for my approval. During testing I also ran the agent with a fail-safe to act on its own.
 
 ![Diagram of the saved loop: detect, diagnose, propose, approve, execute and verify, checked every 5 minutes, with approval before every fix.](assets/remediation-loop.png)
 
@@ -22,13 +22,13 @@ Built by Amear B. Ahmad under his freelance practice, Harbour Frameworks.
 
 ## What it does
 
-Every 5 minutes, the agent checked a web service running in a Docker container on my server. When the check failed, it investigated the host over SSH, diagnosed the root cause with stated reasoning, and proposed the exact commands to fix it. It sent all of that to me over Telegram and **waited for approval before running any fix**.
+Every 5 minutes, the agent checked a web service running in a Docker container on my server. When the check failed, it investigated the host over SSH, diagnosed the root cause with stated reasoning, and proposed the exact commands to fix it. It was designed to send all of that to me over Telegram and **wait for approval before running any fix**. During testing I also ran the agent with a fail-safe to act on its own.
 
 ---
 
 ## The pattern: a closed loop with a gate in it
 
-Six steps: **detect → diagnose → propose → GATE → execute → verify**. In this build the gate sat in front of every fix.
+Six steps: **detect → diagnose → propose → GATE → execute → verify**. This build was designed with the gate in front of every fix.
 
 ```mermaid
 flowchart LR
@@ -49,7 +49,7 @@ flowchart LR
 - **Detect** on a fixed schedule rather than waiting for an alert, because a failure that never emits an event never gets reported.
 - **Diagnose** to a root cause, for example "the container is stopped and PID 7892 is holding its port."
 - **Propose** the exact remediation, the specific commands.
-- **Gate.** The agent's instructions made every fix wait for my approval over Telegram.
+- **Gate.** Every fix was designed to wait for my approval over Telegram.
 - **Execute** the approved commands over SSH.
 - **Verify** and report the result to Telegram in plain language.
 
@@ -57,9 +57,9 @@ None of this is specific to one platform. The stack this one ran on is under [Im
 
 ---
 
-## The safety model: approval before any fix
+## The safety model: designed to wait for approval
 
-The agent's instructions forbade running any fix or modifying command until I approved it over Telegram. It sent the issue, the proposed commands and its reasoning, then waited for my approval.
+In the saved version, the agent's instructions forbid running any fix or modifying command until I approve it over Telegram. It sends the issue, the proposed commands and its reasoning, then waits for my approval. During testing I also ran the agent with a fail-safe to act on its own.
 
 A real escalation from the port-hijack test below (redacted):
 
